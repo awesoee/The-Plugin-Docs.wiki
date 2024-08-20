@@ -76,4 +76,4 @@ It doesn't have any function at its current state. The next page will teach you 
 
 <br/>
 
-### [Next Guide: Updating your Manifest JSON + Renaming your plugin](/Tutorials/ManifestJSONGuide.md)
+### [Next Guide: Updating your Manifest JSON + Renaming your plugin](https://github.com/awesoee/The-Plugin-Docs/wiki/%F0%9F%93%97-1%E2%80%902-Updating-MANIFEST.JSON)
