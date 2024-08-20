@@ -7,7 +7,7 @@ Run this in your terminal to instantly apply changes made in VS Code to your Fra
 It's really convenient and will save you *a lot* of time.
 
 
-## Updating Your Manifest.JSON / Renaming Your Plugin
+# Updating Your Manifest.JSON / Renaming Your Plugin
 
 For these demonstrations, I'll be using the [example metadata plugin.](https://github.com/awesoee/ts-metadata-plugin-example) The steps below work for any plugin type.
 
