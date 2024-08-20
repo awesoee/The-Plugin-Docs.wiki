@@ -1,4 +1,4 @@
-# The Plugin Docs
+# Plugin Tutorials
 
   ## _Beginner Tutorials_
 * [Creating your first plugin](/Tutorials/Tutorial.md)
