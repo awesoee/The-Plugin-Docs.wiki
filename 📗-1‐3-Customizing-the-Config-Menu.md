@@ -51,6 +51,6 @@ _**See how easy it is?**_
 
 ![image](https://github.com/user-attachments/assets/871dc5f6-6d83-404d-a07a-a7b8309b12c0)
 
-In the next tutorial, you will learn about the four plugin types as well as their unique qualities.
+In the next tutorial, you will learn about the four core plugin types as well as their unique qualities.
 
 ### Next: The Four Plugin Types
