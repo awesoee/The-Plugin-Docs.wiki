@@ -1,8 +1,9 @@
 # Before You Begin / Intro to Sass
 
-**In this tutorial, you'll learn how to use Sass, a style programming language similar to CSS.** <br/>
-Sass provides a much easier syntax than CSS, whilst having more features like mixin variables and conditionals. 
+**Sass is a style programming language used by FrayTools plugins to quickly apply designs to rendered components.** <br/>
+It is similar to CSS, but provides a much easier syntax as well as a lot more features.
 
+I won't be covering Sass in this tutorial, but it is recommended to know how it works for future use. <br/>
 You can learn more about Sass [here.](https://sass-lang.com/)
 
 # Customizing Config Menu
@@ -35,7 +36,7 @@ _**It's as simple as that!**_
 
 You can format your text however you want, but I'll be showing you my preferred way of setting it up.
 
-### Add `textAlign: 'center'` to your styles.
+### Add `textAlign: 'center'` to your list of styles.
 
 ![image](https://github.com/user-attachments/assets/14df18f8-4ff9-491a-8686-1480520afb9b)
 
@@ -44,3 +45,12 @@ You can format your text however you want, but I'll be showing you my preferred 
 
 ![image](https://github.com/user-attachments/assets/80703e39-c7da-4081-a766-f4bb765e2bc4)
 
+Save once you're done.
+
+_**See how easy it is?**_
+
+![image](https://github.com/user-attachments/assets/871dc5f6-6d83-404d-a07a-a7b8309b12c0)
+
+In the next tutorial, you will learn about all four plugin types and their unique qualities.
+
+### Next: The Four Plugin Types
