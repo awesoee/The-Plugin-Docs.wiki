@@ -1,1 +1,1 @@
-a
+This page marks the end of the beginner's tutorials section.
