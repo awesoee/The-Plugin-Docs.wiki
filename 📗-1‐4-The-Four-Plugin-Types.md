@@ -1,6 +1,7 @@
+_**This page marks the end of the Beginners section.**_
+
 # Intro
 
-**_This page marks the end of the Beginners section._** <br/> 
 In this tutorial, I'll dive into the unique qualities and characteristics of each of the four plugin types.
 
 Some things you must note about plugin types:
