@@ -74,4 +74,4 @@ In the next tutorial, you're gonna learn how to make this menu look pretty:
 
 <br/>
 
-### [Next Guide: Customizing Your Config Menu](/Tutorials/ConfigMenuGuide.md)
+### [Next Guide: Customizing Your Config Menu](https://github.com/awesoee/The-Plugin-Docs/wiki/%F0%9F%93%97-1%E2%80%903-Customizing-the-Config-Menu)
